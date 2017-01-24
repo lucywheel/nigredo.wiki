@@ -45,9 +45,10 @@
 https://tproger.ru/tools/troubleshooter/
 
 ## Дизайн
-[10 книг по UI/UX дизайну, которые стоит прочитать / Хабрахабр](https://m.habrahabr.ru/company/everydaytools/blog/315846/)
-[Дизайн для iOS](http://miloskiy.com/ios-design-guide-hig-na-russkom/)
-[Utf 8 Иконки](http://htmlarrows.com)
+- [10 книг по UI/UX дизайну, которые стоит прочитать / Хабрахабр](https://m.habrahabr.ru/company/everydaytools/blog/315846/)
+- [Дизайн для iOS](http://miloskiy.com/ios-design-guide-hig-na-russkom/)
+- [Utf 8 Иконки](http://htmlarrows.com)
+- [Кейсы: разработка спецификаций и гайдлайнов (web ui kit)](https://habrahabr.ru/post/320136/)
 ### Стандартные размеры иконок:
 - 1024x1024
 - 512x512
