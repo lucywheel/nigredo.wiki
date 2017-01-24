@@ -1,0 +1,58 @@
+# Ссылки и статьи по верстке и web-разработке
+
+## Советы и руководства для юных падаванов
+- [7 + 1 советов начинающему верстальщику](http://www.gtalk.kz/konkursy/7-1-sovetov-nachinayushhemu-verstalshhiku.html)
+- [Путь HTML/CSS](https://gist.github.com/codedokode/58ebc90bd006baf4b35c)
+- [Статьи и советы для начинающих верстальщиков](https://habrahabr.ru/post/136592/)
+- [Путь HTML-верстальщика](http://css-live.ru/faq/put-verstalshhika.html)
+- [Как быть начинающим разработчиком и не сойти с ума](http://blog.csssr.ru/2016/09/19/how-to-be-a-beginner-developer/)
+- [Как стать хорошим программистом: статья от Google]()
+
+## Инструменты и ресурсы
+- [11 бесплатных онлайн игр, которые обучат вас программировать](https://tproger.ru/digest/learn-to-code-while-playing-games/)
+- [Бесплатные материалы для программистов](https://tproger.ru/articles/free-programming-books/)
+- [Подборка инструментов и ресурсов для веб-разработчиков. Часть вторая. Хостинг, обработка изображений, расширения, учебные ресурсы]
+(https://tproger.ru/digest/web-dev-tools-2/)
+- [Ссылки на ресурсы для практического освоения веб-разработки](https://speckyboy.com/learning-web-development-easy/)
+- [Emmet Live Style](https://habrahabr.ru/post/189748/)
+
+### Webpack
+- [Хабр. 7 бед -- один ответ](https://m.habrahabr.ru/post/245991/)
+- [Fronteder Info.Пакуем как боги](http://frontender.info/packing-the-web-like-a-boss/)
+
+## Статьи о культуре организации фронта
+- https://habrahabr.ru/post/148425/
+- https://m.habrahabr.ru/post/305548/
+- http://csswizardry.com/2015/03/more-transparent-ui-code-with-namespaces/
+- [http://htmlcolorcodes.com/color-chart/flat-design-color-chart/](HTML COLOR CODES)
+- [Наглядная презентация о том, что такое Пиксельное соотношение (для особенно креативных дизайнеров)](http://pepelsbey.net/pres/clear-and-sharp/#21)
+
+## Методологии и организация кода: 
+- [smacss](https://smacss.com/book/categorizing)
+- http://acss.io/quick-start.html
+- http://acss.io/thinking-in-atomic.html
+- https://github.com/chris-pearce/css-guidelines#writing-and-architecturing-css
+- https://github.com/maxmert/maxmertkit
+- [Принципы написания однородного CSS-кода](https://github.com/necolas/idiomatic-css/blob/master/translations/ru-RU/README.md)
+- CSS Layout Grids https://www.w3.org/TR/css-grid-1/
+- CSS Guidelines https://github.com/chris-pearce/css-guidelines/blob/master/README.md
+- [Проектирование](https://m.habrahabr.ru/company/SECL_GROUP/blog/318598/)
+
+## Книги по веб-разработке
+Кристофер Шмитт и Кайл Симпсон «HTML5 рецепты программирование» (издательство O'Reilly)
+
+## Забавное
+https://tproger.ru/tools/troubleshooter/
+
+## Дизайн
+[10 книг по UI/UX дизайну, которые стоит прочитать / Хабрахабр](https://m.habrahabr.ru/company/everydaytools/blog/315846/)
+[Дизайн для iOS](http://miloskiy.com/ios-design-guide-hig-na-russkom/)
+[Utf 8 Иконки](http://htmlarrows.com)
+### Стандартные размеры иконок:
+- 1024x1024
+- 512x512
+- 256x256
+- 128x128
+- 64x64
+- 32x32
+- 16x16
