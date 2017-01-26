@@ -6,9 +6,13 @@
 - [Статьи и советы для начинающих верстальщиков](https://habrahabr.ru/post/136592/)
 - [Путь HTML-верстальщика](http://css-live.ru/faq/put-verstalshhika.html)
 - [Как быть начинающим разработчиком и не сойти с ума](http://blog.csssr.ru/2016/09/19/how-to-be-a-beginner-developer/)
-- [Как стать хорошим программистом: статья от Google]()
+- [Как стать хорошим программистом: статья от Google](https://tproger.ru/articles/google-guide-to-programming/)
 
 ## Инструменты и ресурсы
+- [HTML Book](http://htmlbook.ru/).  Пожалуй, один из самых древних и информативных ресурсов по освоению HTML/CSS. Особенно ценен справочники по HTML и CSS с описанием свойств и атрибутов на русском языке.
+- [Can I Use](http://caniuse.com/). Как следует из названия, данный ресурс позволяет выяснить поддержку браузерами тех или иных технологий.
+
+## Подборки ссылок
 - [11 бесплатных онлайн игр, которые обучат вас программировать](https://tproger.ru/digest/learn-to-code-while-playing-games/)
 - [Бесплатные материалы для программистов](https://tproger.ru/articles/free-programming-books/)
 - [Подборка инструментов и ресурсов для веб-разработчиков. Часть вторая. Хостинг, обработка изображений, расширения, учебные ресурсы]
@@ -49,6 +53,7 @@ https://tproger.ru/tools/troubleshooter/
 - [Дизайн для iOS](http://miloskiy.com/ios-design-guide-hig-na-russkom/)
 - [Utf 8 Иконки](http://htmlarrows.com)
 - [Кейсы: разработка спецификаций и гайдлайнов (web ui kit)](https://habrahabr.ru/post/320136/)
+
 ### Стандартные размеры иконок:
 - 1024x1024
 - 512x512
