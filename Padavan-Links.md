@@ -20,6 +20,10 @@
 - [Ссылки на ресурсы для практического освоения веб-разработки](https://speckyboy.com/learning-web-development-easy/)
 - [Emmet Live Style](https://habrahabr.ru/post/189748/)
 
+## Книги
+- Дэвид Сойер Макфарланд «Новая большая книга CSS» (CSS: The Missing Manual)
+- Кристофер Шмитт и Кайл Симпсон «HTML5 рецепты программирование» (издательство O'Reilly)
+
 ### Webpack
 - [Хабр. 7 бед -- один ответ](https://m.habrahabr.ru/post/245991/)
 - [Fronteder Info.Пакуем как боги](http://frontender.info/packing-the-web-like-a-boss/)
@@ -42,8 +46,6 @@
 - CSS Guidelines https://github.com/chris-pearce/css-guidelines/blob/master/README.md
 - [Проектирование](https://m.habrahabr.ru/company/SECL_GROUP/blog/318598/)
 
-## Книги по веб-разработке
-Кристофер Шмитт и Кайл Симпсон «HTML5 рецепты программирование» (издательство O'Reilly)
 
 ## Забавное
 https://tproger.ru/tools/troubleshooter/
