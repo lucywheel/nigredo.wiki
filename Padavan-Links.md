@@ -21,14 +21,14 @@
 - [Emmet Live Style](https://habrahabr.ru/post/189748/)
 
 ## Книги
-- Дэвид Сойер Макфарланд «Новая большая книга CSS» (CSS: The Missing Manual)
+- Дэвид Сойер Макфарланд «Новая большая книга CSS» (оригинальное название -- "CSS: The Missing Manual").
 - Кристофер Шмитт и Кайл Симпсон «HTML5 рецепты программирование» (издательство O'Reilly)
 
 ### Webpack
 - [Хабр. 7 бед -- один ответ](https://m.habrahabr.ru/post/245991/)
 - [Fronteder Info.Пакуем как боги](http://frontender.info/packing-the-web-like-a-boss/)
 
-## Статьи о культуре организации фронта
+## Статьи о культуре написания кода:
 - https://habrahabr.ru/post/148425/
 - https://m.habrahabr.ru/post/305548/
 - http://csswizardry.com/2015/03/more-transparent-ui-code-with-namespaces/
@@ -48,13 +48,15 @@
 
 
 ## Забавное
-https://tproger.ru/tools/troubleshooter/
+- https://tproger.ru/tools/troubleshooter/
 
 ## Дизайн
 - [10 книг по UI/UX дизайну, которые стоит прочитать / Хабрахабр](https://m.habrahabr.ru/company/everydaytools/blog/315846/)
 - [Дизайн для iOS](http://miloskiy.com/ios-design-guide-hig-na-russkom/)
 - [Utf 8 Иконки](http://htmlarrows.com)
 - [Кейсы: разработка спецификаций и гайдлайнов (web ui kit)](https://habrahabr.ru/post/320136/)
+
+## Unsorted:
 
 ### Стандартные размеры иконок:
 - 1024x1024
