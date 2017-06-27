@@ -7,6 +7,7 @@
 - [Путь HTML-верстальщика](http://css-live.ru/faq/put-verstalshhika.html)
 - [Как быть начинающим разработчиком и не сойти с ума](http://blog.csssr.ru/2016/09/19/how-to-be-a-beginner-developer/)
 - [Как стать хорошим программистом: статья от Google](https://tproger.ru/articles/google-guide-to-programming/)
+- [46 мифов о программировании](https://tproger.ru/articles/46-myths/)
 
 ## Инструменты и ресурсы
 - [HTML Book](http://htmlbook.ru/).  Пожалуй, один из самых древних и информативных ресурсов по освоению HTML/CSS. Особенно справочники по HTML и CSS с описанием свойств и атрибутов на русском языке. Для тех, кто еще не выработал привычку курить спецификации и доки ресурс почти незаменим.
