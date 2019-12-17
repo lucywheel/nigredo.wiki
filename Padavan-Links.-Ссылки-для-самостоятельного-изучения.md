@@ -1,4 +1,5 @@
-# Ссылки и статьи по верстке и web-разработке
+# Ссылки и статьи по обучению web-разработке
+- [Повторное введение в JavaScript (JS учебник)](https://developer.mozilla.org/ru/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
 - [Введение в веб-разработку](https://developer.mozilla.org/ru/docs/Learn)
 - [Начало работы с вебом. Руководство для начинающих](https://developer.mozilla.org/ru/docs/Learn/Getting_started_with_the_web)
 
