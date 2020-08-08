@@ -1,14 +1,7 @@
 # Ссылки и статьи по обучению web-разработке
-
-
 - [Введение в веб-разработку](https://developer.mozilla.org/ru/docs/Learn)
 - [Начало работы с вебом. Руководство для начинающих](https://developer.mozilla.org/ru/docs/Learn/Getting_started_with_the_web)
 
-## Работа с Git
-
-- [Git How To. Интерактивный тур для знакомства с основами Git. Как известно, без Гита ни туда, и не сюда:)](https://githowto.com/ru/setup)
-- [Git-клиент](https://www.syntevo.com/smartgit/download/)
-Однако, настоятельно рекомендуется со временем освоить работу с Git через терминал.
 
 ## Советы и руководства для юных падаванов
 - [7 + 1 советов начинающему верстальщику](http://www.gtalk.kz/konkursy/7-1-sovetov-nachinayushhemu-verstalshhiku.html)
