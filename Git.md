@@ -1,8 +1,9 @@
 # Ссылки на ресурсы по изучению Git
+
+- [Git How To. Интерактивный тур для знакомства с основами Git. Как известно, без Гита ни туда, и не сюда:)](https://githowto.com/ru/setup)
 - [Git How To](https://githowto.com/ru)  — это интерактивный тур, который познакомит вас с основами Git. Тур создан с пониманием того, что лучшим способом научиться чему-нибудь — сделать это своими руками.
 - [Как начать работать с GitHub: быстрый старт (Хабр)](https://habrahabr.ru/post/125799/)
 - [Пошаговая инструкция по работе с git и github](https://github.com/andreiled/mipt-cs-4sem/wiki/%D0%9F%D0%BE%D1%88%D0%B0%D0%B3%D0%BE%D0%B2%D0%B0%D1%8F-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-%D0%BF%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5-%D1%81-git-%D0%B8-github-%D0%B4%D0%BB%D1%8F-%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%D0%BE%D0%B2)
-
 
 ## Git
 - [Установка Git](https://git-scm.com/download/)
@@ -29,3 +30,5 @@
 - [GitHub](https://desktop.github.com/)
 - [Gitbox](http://gitboxapp.com/)
 - [Fork](https://git-fork.com/home)
+- [Smart Git](https://www.syntevo.com/smartgit/download/) Однако, настоятельно рекомендуется со временем освоить работу с Git через терминал.
+
